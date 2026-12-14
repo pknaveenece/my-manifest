@@ -1,0 +1,2 @@
+# my-manifest
+sample manifest
