@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+    <remote
+        name="github"
+        fetch="https://github.com/pknaveenece" />
+
+    <default
+        remote="github"
+        revision="main"
+        sync-j="2" />
+
+    <project
+        name="samplegit"
+        path="D:\My\sample\my-manifest" />
+
+    <project
+        name="git-journey"
+        path="D:\My\sample\" />
+
+</manifest>
